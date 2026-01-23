@@ -46,5 +46,15 @@
             "Tocter"
         ],
         "poster": "dfffff"
+    },
+    {
+        "name": "Maclo Maclo Maclo",
+        "description": "Maclo",
+        "rating": 10.0,
+        "genre": "Maclo",
+        "actors": [
+            "Maclo"
+        ],
+        "poster": "Maclo"
     }
 ]
